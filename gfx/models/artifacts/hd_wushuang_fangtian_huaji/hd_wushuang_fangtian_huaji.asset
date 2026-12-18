@@ -1,3 +1,4 @@
+# 吕布「无双方天画戟」（TW3K set_hero_weapons/chinese_2h_halberd_sky_piercer_unique → lu_bu_weapon LOD0，3843 三角形）：立绘持握 / 宫廷兵器架
 pdxmesh = {
 	name = "hd_wushuang_fangtian_huaji_portrait_mesh"
 	file = "hd_wushuang_fangtian_huaji_portrait.mesh"

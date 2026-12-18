@@ -44,15 +44,6 @@ object={
 	count=0
 }
 object={
-	name="hd_special_yecheng_city"
-	render_pass=MapUnderWater
-	clamp_to_water_level=no
-	generated_content=no
-	layer="temp_layer"
-	pdxmesh="hd_open_lowpoly_chinese_city_mesh"
-	count=0
-}
-object={
 	name="mines"
 	render_pass=MapUnderWater
 	clamp_to_water_level=no

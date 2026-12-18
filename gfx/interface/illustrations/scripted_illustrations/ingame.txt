@@ -4113,7 +4113,7 @@ character_view_bg = {
 			location = {
 				OR = {
 					terrain = terraced_hills
-					has_building_or_higher = paddy_fields_01
+					always = no # HD 11-29：1.21 已删 paddy_fields_01
 				}
 			}
 		}
@@ -4137,7 +4137,7 @@ character_view_bg = {
 			location = {
 				OR = {
 					terrain = terraced_hills
-					has_building_or_higher = paddy_fields_01
+					always = no # HD 11-29：1.21 已删 paddy_fields_01
 				}
 			}
 			is_character_window_main_character = yes
@@ -4165,7 +4165,7 @@ character_view_bg = {
 						location = {
 							OR = {
 								terrain = terraced_hills
-								has_building_or_higher = paddy_fields_01
+								always = no # HD 11-29：1.21 已删 paddy_fields_01
 							}
 						}
 					}
@@ -4186,7 +4186,7 @@ character_view_bg = {
 						location = {
 							OR = {
 								terrain = terraced_hills
-								has_building_or_higher = paddy_fields_01
+								always = no # HD 11-29：1.21 已删 paddy_fields_01
 							}
 						}
 					}
@@ -4207,7 +4207,7 @@ character_view_bg = {
 						location = {
 							OR = {
 								terrain = terraced_hills
-								has_building_or_higher = paddy_fields_01
+								always = no # HD 11-29：1.21 已删 paddy_fields_01
 							}
 						}
 					}
@@ -10469,6 +10469,34 @@ character_view_bg = {
 
 	##########################################
 
+	# UUII: Han army members use the camp scene before court backgrounds.
+	texture = {
+		reference = "event_scenes/uuii_han_camp.dds"
+
+		trigger = {
+			is_alive = yes
+			is_imprisoned = no
+			is_in_army = yes
+			uuii_han_character_background_culture_trigger = yes
+			NOR = {
+				east_asian_governor_trigger = yes
+				primary_spouse ?= { east_asian_governor_trigger = yes }
+				any_close_family_member = { byzantine_governor_close_family_trigger = yes }
+			}
+		}
+	}
+
+	# UUII: Han high-rank rulers keep the vanilla East Asian throne eligibility.
+	texture = {
+		reference = "event_scenes/uuii_han_court.dds"
+
+		trigger = {
+			is_alive = yes
+			is_imprisoned = no
+			high_tier_throne_room_trigger = { REGION = east_asia }
+			uuii_han_character_background_culture_trigger = yes
+		}
+	}
 	# East Asia, high rank
 	texture = {
 		reference = "event_scenes/tgp_asia_throne_room.dds"
@@ -12416,4 +12444,129 @@ character_private = {
 		reference = "environment_event_temple"
 	}
 
+}
+
+### Holding district button in the county view, based on the holding's province
+holding_district_icon = {
+	folder = "gfx/interface/icons/building_types/holding_type"
+
+	# Castle
+	texture = {
+		reference = "castle_asia.dds"
+		trigger = {
+			has_holding_type = castle_holding
+			graphical_holding_icon_east_asia_trigger = yes
+		}
+	}
+	texture = {
+		reference = "castle_india.dds"
+		trigger = {
+			has_holding_type = castle_holding
+			graphical_holding_icon_india_trigger = yes
+		}
+	}
+	texture = {
+		reference = "castle_mena.dds"
+		trigger = {
+			has_holding_type = castle_holding
+			graphical_holding_icon_mena_trigger = yes
+		}
+	}
+	texture = {
+		reference = "castle_medi.dds"
+		trigger = {
+			has_holding_type = castle_holding
+			graphical_holding_icon_mediterranean_trigger = yes
+		}
+	}
+	texture = {
+		reference = "castle.dds"
+		trigger = { has_holding_type = castle_holding }
+	}
+
+	# City
+	texture = {
+		reference = "city_asia.dds"
+		trigger = {
+			has_holding_type = city_holding
+			graphical_holding_icon_east_asia_trigger = yes
+		}
+	}
+	texture = {
+		reference = "city_india.dds"
+		trigger = {
+			has_holding_type = city_holding
+			graphical_holding_icon_india_trigger = yes
+		}
+	}
+	texture = {
+		reference = "city_mena.dds"
+		trigger = {
+			has_holding_type = city_holding
+			graphical_holding_icon_mena_trigger = yes
+		}
+	}
+	texture = {
+		reference = "city_medi.dds"
+		trigger = {
+			has_holding_type = city_holding
+			graphical_holding_icon_mediterranean_trigger = yes
+		}
+	}
+	texture = {
+		reference = "city.dds"
+		trigger = { has_holding_type = city_holding }
+	}
+
+	# Temple
+	texture = {
+		reference = "temple_asia.dds"
+		trigger = {
+			has_holding_type = church_holding
+			graphical_holding_icon_east_asia_trigger = yes
+		}
+	}
+	texture = {
+		reference = "temple_india.dds"
+		trigger = {
+			has_holding_type = church_holding
+			graphical_holding_icon_india_trigger = yes
+		}
+	}
+	texture = {
+		reference = "temple_mena.dds"
+		trigger = {
+			has_holding_type = church_holding
+			graphical_holding_icon_mena_trigger = yes
+		}
+	}
+	texture = {
+		reference = "temple_medi.dds"
+		trigger = {
+			has_holding_type = church_holding
+			graphical_holding_icon_mediterranean_trigger = yes
+		}
+	}
+	texture = {
+		reference = "temple.dds"
+		trigger = { has_holding_type = church_holding }
+	}
+
+	# No cultural variants
+	texture = {
+		reference = "temple_citadel.dds"
+		trigger = { has_holding_type = temple_citadel_holding }
+	}
+	texture = {
+		reference = "tribes.dds"
+		trigger = { has_holding_type = tribal_holding }
+	}
+	texture = {
+		reference = "nomad.dds"
+		trigger = { has_holding_type = nomad_holding }
+	}
+	texture = {
+		reference = "herder.dds"
+		trigger = { has_holding_type = herder_holding }
+	}
 }
