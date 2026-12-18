@@ -27,7 +27,7 @@ pdxmesh = {
 		shader = "portrait_attachment_pattern"
 		shader_file = "gfx/FX/jomini/portrait.shader"
 		rasterizerstate = "rasterizer_no_culling"
-		additional_shader_defines = { "DOUBLE_SIDED_ENABLED" "SECOND_COLOR_MASK" }
+		additional_shader_defines = { "DOUBLE_SIDED_ENABLED" }
 	}
 	meshsettings = {
 		name = "m_clothes_hd_historic_sabre_light_01_hemShape"
@@ -38,7 +38,7 @@ pdxmesh = {
 		shader = "portrait_attachment_pattern"
 		shader_file = "gfx/FX/jomini/portrait.shader"
 		rasterizerstate = "rasterizer_no_culling"
-		additional_shader_defines = { "DOUBLE_SIDED_ENABLED" "SECOND_COLOR_MASK" }
+		additional_shader_defines = { "DOUBLE_SIDED_ENABLED" }
 	}
 	meshsettings = {
 		name = "m_clothes_hd_historic_sabre_light_01_collarShape"
@@ -74,6 +74,6 @@ entity = {
 	attribute = { name = "bs_body_seated" blend_shape = "m_clothes_hd_historic_sabre_light_01_bs_seated" }
 	game_data = { portrait_entity_user_data = { portrait_accessory = {
 		pattern_mask = "gfx/models/portraits/m_clothes/hd_historic_sabre_light_01/m_clothes_hd_historic_sabre_light_01_pattern_masks.dds"
-		variation = "hd_historic_equipment_plain_02"
+		variation = "hd_armor_lining_dye_01"
 	} } }
 }

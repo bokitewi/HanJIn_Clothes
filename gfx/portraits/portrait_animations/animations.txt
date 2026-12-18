@@ -153,8 +153,8 @@ idle = {
 			}
 			portrait_modifier_pack = one_handed_sword
 		}
-		
-		
+
+
 
 		infirm_elder = {
 			animation = { head = "holding_crutch" torso = "holding_crutch" }
@@ -595,7 +595,7 @@ idle = {
 				modifier = {
 					is_adult = yes
 					asian_variants = yes
-					government_allows = administrative
+					government_has_mechanic = administrative
 					NOT = { has_trait = devoted }
 					merit_level > 0
 					add = {70 110}
@@ -603,14 +603,14 @@ idle = {
 				modifier = {
 					AND = {
 						is_female = yes
-						faith = { has_doctrine = doctrine_gender_male_dominated }
+						rite = { rite_has_doctrine = doctrine_gender_male_dominated }
 					}
 					factor = 0
 				}
 				modifier = {
 					AND = {
 						is_male = yes
-						faith = { has_doctrine = doctrine_gender_female_dominated }
+						rite = { rite_has_doctrine = doctrine_gender_female_dominated }
 					}
 					factor = 0
 				}
@@ -625,7 +625,7 @@ idle = {
 				modifier = {
 					is_adult = yes
 					asian_variants = yes
-					government_allows = administrative
+					government_has_mechanic = administrative
 					NOT = { has_trait = devoted }
 					merit_level > 0
 					add = {80 120}
@@ -633,14 +633,14 @@ idle = {
 				modifier = {
 					AND = {
 						is_female = yes
-						faith = { has_doctrine = doctrine_gender_male_dominated }
+						rite = { rite_has_doctrine = doctrine_gender_male_dominated }
 					}
 					factor = 0
 				}
 				modifier = {
 					AND = {
 						is_male = yes
-						faith = { has_doctrine = doctrine_gender_female_dominated }
+						rite = { rite_has_doctrine = doctrine_gender_female_dominated }
 					}
 					factor = 0
 				}
@@ -655,7 +655,7 @@ idle = {
 				modifier = {
 					is_adult = yes
 					asian_variants = yes
-					government_allows = administrative
+					government_has_mechanic = administrative
 					NOT = { has_trait = devoted }
 					merit_level > 0
 					add = {90 130}
@@ -663,14 +663,14 @@ idle = {
 				modifier = {
 					AND = {
 						is_female = yes
-						faith = { has_doctrine = doctrine_gender_male_dominated }
+						rite = { rite_has_doctrine = doctrine_gender_male_dominated }
 					}
 					factor = 0
 				}
 				modifier = {
 					AND = {
 						is_male = yes
-						faith = { has_doctrine = doctrine_gender_female_dominated }
+						rite = { rite_has_doctrine = doctrine_gender_female_dominated }
 					}
 					factor = 0
 				}
@@ -5757,7 +5757,7 @@ war_over_win = {
 								government_has_flag = government_is_theocracy
 							}
 							religion = religion:christianity_religion
-							NOT = { faith = faith:orthodox }
+							NOT = { rite = rite:byzantine_rite }
 						}
 					}
 				}
@@ -9537,6 +9537,718 @@ map_fear = {
 			animations = fat_additive
 			animations = dwarf_additive
 			animations = child_additive
+		}
+	}
+}
+
+# CK3 1.21 animations in addition to the Han-Jin clothing pack.
+mental_anguish = {
+	#Called mental agony in its files
+	default = {
+		default = { head = "mental_agony_action" torso = "mental_agony_action" }
+		portrait_modifier = {
+			animations = emotion_pain_decal
+		}
+	}
+}
+
+thinking_all = {
+	barbershop = no
+	default = {
+		default = { head = "emotion_thinking_entry" torso = "emotion_thinking_entry" }
+		portrait_modifier = {
+			animations = AI_rational_decal
+		}
+
+		thinking_rational_fat = {
+			animation = { head = "emotion_thinkingFat_entry" torso = "emotion_thinkingFat_entry" }
+			weight = {
+				base = 0
+				modifier = {
+					should_use_fat_animation = yes
+					add = { 0.0 100.0 } # Random chance
+				}
+				modifier = {
+					factor = 0
+					should_use_fat_dwarf_animation = yes
+				}
+			}
+		}
+
+		thinking_rational_fat_dwarf = {
+			animation = { head = "emotion_thinkingFatDwarf_entry" torso = "emotion_thinkingFatDwarf_entry" }
+			weight = {
+				base = 0
+				modifier = {
+					should_use_fat_dwarf_animation = yes
+					add = { 0.0 100.0 } # Random chance
+				}
+				modifier = {
+					factor = 0
+					should_use_fat_animation = yes
+				}
+			}
+		}
+
+		thinking = {
+			animation = { head = "emotion_thinking_entry" torso = "emotion_thinking_entry" }
+			weight = {
+				base = 0
+				modifier = {
+					add = { 0.0 100.0 } # Random chance
+				}
+				modifier = {
+					factor = 0
+					OR = {
+						should_use_fat_animation = yes
+						should_use_fat_dwarf_animation = yes
+					}
+				}
+			}
+		}
+
+		pondering = {
+			animation = { head = "pondering_start" torso = "pondering_start" }
+			weight = {
+				base = 0
+				modifier = {
+					add = { 0.0 100.0 } # Random chance
+				}
+			}
+		}
+
+		contemplating = {
+			animation = { head = "contemplating" torso = "contemplating" }
+			weight = {
+				base = 0
+				modifier = {
+					add = { 0.0 100.0 } # Random chance
+				}
+			}
+		}
+
+		deliberation = {
+			animation = { head = "deliberation" torso = "deliberation" }
+			weight = {
+				base = 0
+				modifier = {
+					add = { 0.0 100.0 } # Random chance
+				}
+			}
+		}
+	}
+}
+
+contemplating = {
+	default = {
+		default = { head = "contemplating" torso = "contemplating" }
+		portrait_modifier = {
+			animations = AI_rational_decal
+		}
+	}
+}
+
+deliberation = {
+	default = {
+		default = { head = "deliberation" torso = "deliberation" }
+		portrait_modifier = {
+			animations = AI_rational_decal
+		}
+	}
+}
+
+eating = {
+	default = {
+		default = { head = "eating" torso = "eating" }
+		portrait_modifier = {
+			animations_props = gdp_meatbone_left
+		}
+	}
+}
+
+eating_salami = {
+	default = {
+		default = { head = "eating" torso = "eating" }
+		portrait_modifier = {
+			animations_props = gdp_salami_01
+		}
+	}
+}
+
+holding_salami = {
+	default = {
+		default = { head = "holding_tally_stick" torso = "holding_tally_stick" }
+		portrait_modifier = {
+			animations_props = gdp_salami_01
+		}
+	}
+}
+
+condemnation = {
+	default = {
+		default = { head = "condemnation" torso = "condemnation" }
+	}
+}
+
+pointing = {
+	default = {
+		default = { head = "pointing" torso = "pointing" }
+	}
+}
+
+villain = {
+	default = {
+		default = { head = "villain" torso = "villain" }
+		portrait_modifier = {
+			animations = AI_vengeful_decal
+		}
+	}
+}
+
+waving = {
+	default = {
+		default = { head = "waving" torso = "waving" }
+	}
+}
+
+royal_wave = {
+	default = {
+		default = { head = "royal_wave" torso = "royal_wave" }
+	}
+}
+
+arguing = {
+	default = {
+		default = { head = "arguing" torso = "arguing" }
+	}
+}
+
+biting_coin = {
+	default = {
+		default = { head = "biting_coin" torso = "biting_coin" }
+		portrait_modifier = {
+			animations = female_prop_fix_additive
+			animations_props = gdp_coin_01_right
+		}
+	}
+}
+
+holding_scales = {
+	default = {
+		default = { head = "holding_scales" torso = "holding_scales" }
+		portrait_modifier = {
+			animations_props = gdp_scale_01
+			animations_props = gdp_coin_01_left
+		}
+	}
+}
+
+holding_scales_horse = {
+	default = {
+		default = { head = "holding_scales_horse" torso = "holding_scales_horse" }
+		portrait_modifier = {
+			animations_props = gdp_scale_01
+			animations_props = ep2_horse_01_idle
+		}
+	}
+}
+
+holding_tally_stick = {
+	default = {
+		default = { head = "holding_tally_stick" torso = "holding_tally_stick" }
+		portrait_modifier = {
+			animations_props = gdp_tally_stick_left
+		}
+	}
+}
+
+merchant_gesturing = {
+	default = {
+		default = { head = "merchant_gesturing" torso = "merchant_gesturing" }
+	}
+}
+
+merchant_box = {
+	default = {
+		default = { head = "merchant_box" torso = "merchant_box" }
+		merchant_box = {
+			animation = { head = "merchant_box" torso = "merchant_box" }
+			portrait_modifier_pack = cultural_boxes
+		}
+	}
+}
+
+throwing_coin = {
+	default = {
+		default = { head = "throwing_coin" torso = "throwing_coin" }
+		portrait_modifier = {
+			animations_props = gdp_coin_01_right
+			animations_props = steward_prop
+		}
+	}
+}
+
+trade_deal = {
+	default = {
+		default = { head = "trade_deal" torso = "trade_deal" }
+	}
+}
+
+holding_yoke = {
+	default = {
+		default = { head = "idle_yoke" torso = "idle_yoke" }
+		portrait_modifier = {
+			animations_props = gdp_yoke_01
+		}
+	}
+}
+
+acknowledging_crozier = {
+	default = {
+		force = yes
+		default = { head = "acknowledging_crozier" torso = "acknowledging_crozier" }
+		acknowledging_crozier = {
+			animation = { head = "acknowledging_crozier" torso = "acknowledging_crozier" }
+			portrait_modifier_pack = crozier
+		}
+		portrait_modifier = {
+			animations = female_prop_fix_additive
+		}
+	}
+}
+
+divine_gesture_1 = {
+	default = {
+		default = { head = "divine_gesture_1" torso = "divine_gesture_1" }
+		portrait_modifier = {
+			animations = AI_zealous_decal
+		}
+	}
+}
+
+divine_gesture_2 = {
+	default = {
+		default = { head = "divine_gesture_2" torso = "divine_gesture_2" }
+		portrait_modifier = {
+			animations = AI_zealous_decal
+		}
+	}
+}
+
+divine_gesture_3 = {
+	default = {
+		default = { head = "divine_gesture_3" torso = "divine_gesture_3" }
+		force = yes
+		portrait_modifier = {
+			animations = AI_zealous_decal
+		}
+		divine_gesture_3 = {
+			animation = { head = "divine_gesture_3" torso = "divine_gesture_3" }
+			portrait_modifier_pack = closed_book_left
+		}
+	}
+}
+
+divine_gesture_4 = {
+	default = {
+		default = { head = "divine_gesture_4" torso = "divine_gesture_4" }
+		divine_gesture_4 = {
+			animation = { head = "divine_gesture_4" torso = "divine_gesture_4" }
+			portrait_modifier_set = {
+				portrait_modifier_pack = crozier_right
+			}
+			portrait_modifier_set = {
+				portrait_modifier_pack = closed_book_left
+			}
+			portrait_modifier_set = {
+				portrait_modifier = {
+					animations = AI_zealous_decal
+				}
+			}
+		}
+	}
+}
+
+divine_ecstasy = {
+	default = {
+		default = { head = "divine_ecstasy" torso = "divine_ecstasy" }
+		portrait_modifier = {
+			animations = AI_zealous_decal
+		}
+	}
+}
+
+divine_ecstasy_kneeling = {
+	default = {
+		default = { head = "divine_ecstasy_kneeling" torso = "divine_ecstasy_kneeling" }
+		portrait_modifier = {
+			animations = AI_zealous_decal
+		}
+	}
+}
+
+holding_crozier = {
+	default = {
+		default = { head = "holding_staff_loop" torso = "holding_staff_loop" }
+		holding_crozier = {
+			animation = { head = "holding_staff_loop" torso = "holding_staff_loop" }
+			portrait_modifier_pack = crozier
+		}
+	}
+}
+
+prayer_muslim = {
+	barbershop = no
+	default = {
+		default = { head = "muslim_prayer" torso = "muslim_prayer" }
+		portrait_modifier = {
+			animations = AI_zealous_decal
+		}
+	}
+}
+
+prayer_crossing = {
+	default = {
+		default = { head = "crossing_prayer" torso = "crossing_prayer" }
+		portrait_modifier = {
+			animations = AI_zealous_decal
+		}
+	}
+}
+
+prayer_standing = {
+	default = {
+		default = { head = "praying_standing" torso = "praying_standing" }
+		portrait_modifier = {
+			animations = AI_zealous_decal
+		}
+	}
+}
+
+prayer_standing_eyes = {
+	default = {
+		default = { head = "praying_standing_eyes" torso = "praying_standing_eyes" }
+		portrait_modifier = {
+			animations = AI_zealous_decal
+		}
+	}
+}
+
+preaching = {
+	default = {
+		default = { head = "preaching" torso = "preaching" }
+		force = yes
+		portrait_modifier = {
+			animations = AI_zealous_decal
+		}
+		preaching = {
+			animation = { head = "preaching" torso = "preaching" }
+			weight = {
+				base = 100
+			}
+			portrait_modifier_pack = open_book
+		}
+	}
+}
+
+preaching_no_book = {
+	default = {
+		default = { head = "preaching_no_book_1" torso = "preaching_no_book_1" }
+		portrait_modifier = {
+			animations = AI_zealous_decal
+		}
+	}
+}
+
+thurible = {
+	default = {
+		default = { head = "thurible" torso = "thurible" }
+		portrait_modifier = {
+			animations_props = pam_thurible_01
+			animations = AI_zealous_decal
+		}
+	}
+}
+
+situla = {
+	default = {
+		default = { head = "situla" torso = "situla" }
+		portrait_modifier = {
+			animations_props = pam_situla_01
+			animations = AI_zealous_decal
+		}
+	}
+}
+
+priest_good = {
+	default = {
+		default = { head = "priest_good" torso = "priest_good" }
+		priest_good = {
+			animation = { head = "priest_good" torso = "priest_good" }
+			portrait_modifier_pack = crozier
+		}
+	}
+}
+
+priest_corrupt = {
+	default = {
+		default = { head = "priest_corrupt" torso = "priest_corrupt" }
+		priest_corrupt = {
+			animation = { head = "priest_corrupt" torso = "priest_corrupt" }
+			portrait_modifier_pack = crozier
+		}
+	}
+}
+
+whipping = {
+	default = {
+		default = { head = "whipping" torso = "whipping" }
+		portrait_modifier = {
+			animations_props = pam_whip_01
+			animations = AI_zealous_decal
+		}
+	}
+}
+
+self_flagellation = {
+	default = {
+		default = { head = "self_flagellation" torso = "self_flagellation" }
+		portrait_modifier = {
+			animations_props = pam_whip_01
+			animations = AI_zealous_decal
+		}
+	}
+}
+
+spiritual_fulfillment = {
+	barbershop = no
+	default = {
+		default = { head = "idle" torso = "idle" }
+		divine_ecstasy = {
+			animation = { head = "divine_ecstasy" torso = "divine_ecstasy" }
+			weight = {
+				base = 0
+				modifier = {
+					add = 100
+					spiritual_fulfillment >= 60
+				}
+			}
+		}
+		zealous_superior = {
+			animation = { head = "zealous_superior" torso = "zealous_superior" }
+			weight = {
+				base = 0
+				modifier = {
+					add = 100
+					spiritual_fulfillment >= 20
+					spiritual_fulfillment < 60
+				}
+			}
+		}
+		happiness = {
+			animation = { head = "emotion_happy_entry" torso = "emotion_happy_entry" }
+			weight = {
+				base = 0
+				modifier = {
+					add = 100
+					spiritual_fulfillment > -20
+					spiritual_fulfillment < 20
+				}
+			}
+		}
+		fear = {
+			animation = { head = "emotion_fear_entry" torso = "emotion_fear_entry" }
+			weight = {
+				base = 0
+				modifier = {
+					add = 100
+					spiritual_fulfillment <= -20
+					spiritual_fulfillment > -60
+				}
+			}
+		}
+		mental_agony = {
+			animation = { head = "mental_agony" torso = "mental_agony" }
+			weight = {
+				base = 0
+				modifier = {
+					add = 100
+					spiritual_fulfillment <= -60
+				}
+			}
+		}
+	}
+}
+
+zealous_superior = {
+	default = {
+		default = { head = "zealous_superior" torso = "zealous_superior" }
+		portrait_modifier = {
+			animations = AI_zealous_decal
+		}
+	}
+}
+
+sword_shield_aggressive = {
+	default = {
+		default = { head = "sword_shield_aggressive" torso = "sword_shield_aggressive" }
+		sword_shield_aggressive = {
+			animation = { head = "sword_shield_aggressive" torso = "sword_shield_aggressive" }
+			portrait_modifier_pack = council_marshal_shield
+		}
+	}
+}
+
+dromedary_riding = {
+	default = {
+		default = { head = "dromedary_riding" torso = "dromedary_riding" }
+		portrait_modifier = {
+			animations_props = gdp_dromedary_saddle
+			animations = no_cloak
+		}
+	}
+}
+
+dromedary_riding_tired = {
+	default = {
+		default = { head = "dromedary_riding_tired" torso = "dromedary_riding_tired" }
+		portrait_modifier = {
+			animations_props = gdp_dromedary_saddle
+			animations = no_cloak
+		}
+	}
+}
+
+dromedary_leading = {
+	default = {
+		default = { head = "dromedary_leading" torso = "dromedary_leading" }
+		portrait_modifier = {
+			animations_props = gdp_dromedary_baggage
+		}
+	}
+}
+
+dromedary_holding = {
+	default = {
+		default = { head = "dromedary_holding" torso = "dromedary_holding" }
+		portrait_modifier = {
+			animations_props = gdp_dromedary_baggage
+		}
+	}
+}
+
+dromedary_petting = {
+	default = {
+		default = { head = "dromedary_petting" torso = "dromedary_petting" }
+		portrait_modifier = {
+			animations_props = gdp_dromedary_baggage
+			animations = female_prop_fix_additive
+		}
+	}
+}
+
+donkey_riding = {
+	default = {
+		default = { head = "donkey_riding" torso = "donkey_riding" }
+		portrait_modifier = {
+			animations_props = gdp_donkey_saddle_riding
+			animations = no_cloak
+		}
+		donkey_riding_child = { # Children get no donkey
+			animation = { head = "donkey_standing" torso = "donkey_standing" }
+			weight = {
+				base = 0
+				modifier = {
+					add = 100
+					OR = {
+						scope:age <= 13
+					}
+				}
+			}
+			portrait_modifier = {
+				animations_props = gdp_donkey_saddle_no_riding
+			}
+		}
+	}
+}
+
+donkey_leading = {
+	default = {
+		default = { head = "donkey_leading" torso = "donkey_leading" }
+		portrait_modifier = {
+			animations_props = gdp_donkey_baggage
+		}
+		donkey_leading_child = { # Children and short/tall people just walk
+			animation = { head = "donkey_walking" torso = "donkey_walking" }
+			weight = {
+				base = 0
+				modifier = {
+					add = 100
+					OR = {
+						is_dwarf_height = yes
+						scope:age <= 15
+						has_trait = giant
+					}
+				}
+			}
+			portrait_modifier = {
+				animations_props = gdp_donkey_baggage
+			}
+		}
+	}
+}
+
+donkey_standing_baggage = {
+	default = {
+		default = { head = "donkey_standing" torso = "donkey_standing" }
+		portrait_modifier = {
+			animations_props = gdp_donkey_baggage
+		}
+	}
+}
+
+donkey_standing_saddle = {
+	default = {
+		default = { head = "donkey_standing" torso = "donkey_standing" }
+		portrait_modifier = {
+			animations_props = gdp_donkey_saddle_no_riding
+		}
+	}
+}
+
+donkey_petting = {
+	default = {
+		default = { head = "donkey_petting" torso = "donkey_petting" }
+		portrait_modifier = {
+			animations_props = gdp_donkey
+			animations = female_prop_fix_additive
+		}
+	}
+}
+
+singing = {
+	default = {
+		default = { head = "singing" torso = "singing" }
+	}
+}
+
+juggling = {
+	default = {
+		default = { head = "juggling_one_hand_trick" torso = "juggling_one_hand_trick" }
+		portrait_modifier = {
+			animations_props = gdp_juggling_ball_left
+			animations_props = gdp_juggling_ball_right
+			animations = female_prop_fix_additive
+		}
+	}
+}
+
+map_scales = {
+	barbershop = no
+	default = {
+		default = { head = "holding_scales_idle" torso = "holding_scales_idle" }
+		portrait_modifier = {
+			animations_props = gdp_scale_01
 		}
 	}
 }

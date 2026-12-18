@@ -23,10 +23,10 @@ pdxmesh = {
 		texture_diffuse = "tex_45eba7e2b4fe2240_diffuse.dds"
 		texture_normal = "tex_45eba7e2b4fe2240_normal.dds"
 		texture_specular = "tex_45eba7e2b4fe2240_properties.dds"
-		shader = "portrait_attachment_pattern"
+		shader = "portrait_attachment"
 		shader_file = "gfx/FX/jomini/portrait.shader"
 		rasterizerstate = "rasterizer_no_culling"
-		additional_shader_defines = { "DOUBLE_SIDED_ENABLED" "SECOND_COLOR_MASK" }
+		additional_shader_defines = { "DOUBLE_SIDED_ENABLED" }
 	}
 	meshsettings = {
 		name = "m_clothes_hd_historic_spear_guards_01_collarShape"
@@ -48,7 +48,7 @@ pdxmesh = {
 		shader = "portrait_attachment_pattern"
 		shader_file = "gfx/FX/jomini/portrait.shader"
 		rasterizerstate = "rasterizer_no_culling"
-		additional_shader_defines = { "DOUBLE_SIDED_ENABLED" "SECOND_COLOR_MASK" }
+		additional_shader_defines = { "DOUBLE_SIDED_ENABLED" }
 	}
 	meshsettings = {
 		name = "m_clothes_hd_historic_spear_guards_01_hemShape"
@@ -59,7 +59,7 @@ pdxmesh = {
 		shader = "portrait_attachment_pattern"
 		shader_file = "gfx/FX/jomini/portrait.shader"
 		rasterizerstate = "rasterizer_no_culling"
-		additional_shader_defines = { "DOUBLE_SIDED_ENABLED" "SECOND_COLOR_MASK" }
+		additional_shader_defines = { "DOUBLE_SIDED_ENABLED" }
 	}
 	meshsettings = {
 		name = "m_clothes_hd_historic_spear_guards_01_shoulderShape"
@@ -94,6 +94,6 @@ entity = {
 	attribute = { name = "bs_body_dwarf_1" blend_shape = "m_clothes_hd_historic_spear_guards_01_bs_dwarf" }
 	game_data = { portrait_entity_user_data = { portrait_accessory = {
 		pattern_mask = "gfx/models/portraits/m_clothes/hd_historic_spear_guards_01/m_clothes_hd_historic_spear_guards_01_pattern_masks.dds"
-		variation = "hd_ten_equipment_plain"
+		variation = "hd_armor_lining_dye_01"
 	} } }
 }

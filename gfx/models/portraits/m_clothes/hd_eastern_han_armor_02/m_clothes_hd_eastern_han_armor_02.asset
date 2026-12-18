@@ -15,7 +15,7 @@ pdxmesh = {
 		shader = "portrait_attachment_pattern"
 		shader_file = "gfx/FX/jomini/portrait.shader"
 		rasterizerstate = "rasterizer_no_culling"
-		additional_shader_defines = { "DOUBLE_SIDED_ENABLED" "SECOND_COLOR_MASK" }
+		additional_shader_defines = { "DOUBLE_SIDED_ENABLED" }
 	}
 	meshsettings = {
 		name = "m_clothes_hd_eastern_han_armor_02_collarShape"
@@ -37,7 +37,7 @@ pdxmesh = {
 		shader = "portrait_attachment_pattern"
 		shader_file = "gfx/FX/jomini/portrait.shader"
 		rasterizerstate = "rasterizer_no_culling"
-		additional_shader_defines = { "DOUBLE_SIDED_ENABLED" "SECOND_COLOR_MASK" }
+		additional_shader_defines = { "DOUBLE_SIDED_ENABLED" }
 	}
 	meshsettings = {
 		name = "m_clothes_hd_eastern_han_armor_02_chestShape"
@@ -111,10 +111,10 @@ pdxmesh = {
 		texture_diffuse = "tex_42a6838647845435_diffuse.dds"
 		texture_normal = "tex_42a6838647845435_normal.dds"
 		texture_specular = "tex_42a6838647845435_properties.dds"
-		shader = "portrait_attachment_pattern"
+		shader = "portrait_attachment"
 		shader_file = "gfx/FX/jomini/portrait.shader"
 		rasterizerstate = "rasterizer_no_culling"
-		additional_shader_defines = { "DOUBLE_SIDED_ENABLED" "SECOND_COLOR_MASK" }
+		additional_shader_defines = { "DOUBLE_SIDED_ENABLED" }
 	}
 	meshsettings = {
 		name = "m_clothes_hd_eastern_han_armor_02_belt_2Shape"
@@ -149,6 +149,6 @@ entity = {
 	attribute = { name = "bs_body_dwarf_1" blend_shape = "m_clothes_hd_eastern_han_armor_02_bs_dwarf" }
 	game_data = { portrait_entity_user_data = { portrait_accessory = {
 		pattern_mask = "gfx/models/portraits/m_clothes/hd_eastern_han_armor_02/m_clothes_hd_eastern_han_armor_02_pattern_masks.dds"
-		variation = "hd_ten_equipment_plain"
+		variation = "hd_armor_lining_red_01"
 	} } }
 }

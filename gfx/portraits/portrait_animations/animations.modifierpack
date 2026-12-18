@@ -427,6 +427,35 @@ one_handed_sword = {
 		animations = female_prop_fix_additive
 	}
 
+	portrait_modifier = { # HanJIn: Han weapon (mid/high tier)
+		trigger = {
+			culture = { has_clothing_gfx = chinese_clothing_gfx }
+			hd_early_era_chinese_trigger = yes
+			OR = {
+				is_knight = yes
+				hd_early_era_high_armor_rank_trigger = yes
+				hd_early_era_mid_armor_rank_trigger = yes
+			}
+		}
+		hd_weapon_props = hd_han_sword_high
+		animations = council_marshal_decal
+		animations = fat_additive
+		animations = dwarf_additive
+		animations = female_prop_fix_additive
+	}
+
+	portrait_modifier = { # HanJIn: Han weapon (low tier)
+		trigger = {
+			culture = { has_clothing_gfx = chinese_clothing_gfx }
+			hd_early_era_chinese_trigger = yes
+		}
+		hd_weapon_props = hd_han_sword_low
+		animations = council_marshal_decal
+		animations = fat_additive
+		animations = dwarf_additive
+		animations = female_prop_fix_additive
+	}
+
 	portrait_modifier = { # Chinese
 		trigger = {
 			culture = { has_clothing_gfx = chinese_clothing_gfx }
@@ -684,6 +713,29 @@ two_handed_spear = {
 		animations = AI_vengeful_decal
 	}
 
+	portrait_modifier = { # HanJIn: Han weapon (mid/high tier)
+		trigger = {
+			culture = { has_clothing_gfx = chinese_clothing_gfx }
+			hd_early_era_chinese_trigger = yes
+			OR = {
+				is_knight = yes
+				hd_early_era_high_armor_rank_trigger = yes
+				hd_early_era_mid_armor_rank_trigger = yes
+			}
+		}
+		hd_weapon_props = hd_han_polearm_high
+		animations = AI_vengeful_decal
+	}
+
+	portrait_modifier = { # HanJIn: Han weapon (low tier)
+		trigger = {
+			culture = { has_clothing_gfx = chinese_clothing_gfx }
+			hd_early_era_chinese_trigger = yes
+		}
+		hd_weapon_props = hd_han_polearm_low
+		animations = AI_vengeful_decal
+	}
+
 	portrait_modifier = { # Chinese
 		trigger = {
 			culture = {
@@ -861,6 +913,35 @@ lefthanded_one_handed_sword = {
 		animations = female_prop_fix_additive
 	}
 
+	portrait_modifier = { # HanJIn: Han weapon (mid/high tier)
+		trigger = {
+			culture = { has_clothing_gfx = chinese_clothing_gfx }
+			hd_early_era_chinese_trigger = yes
+			OR = {
+				is_knight = yes
+				hd_early_era_high_armor_rank_trigger = yes
+				hd_early_era_mid_armor_rank_trigger = yes
+			}
+		}
+		hd_weapon_props = hd_han_sword_high_left
+		animations = council_marshal_decal
+		animations = fat_additive
+		animations = dwarf_additive
+		animations = female_prop_fix_additive
+	}
+
+	portrait_modifier = { # HanJIn: Han weapon (low tier)
+		trigger = {
+			culture = { has_clothing_gfx = chinese_clothing_gfx }
+			hd_early_era_chinese_trigger = yes
+		}
+		hd_weapon_props = hd_han_sword_low_left
+		animations = council_marshal_decal
+		animations = fat_additive
+		animations = dwarf_additive
+		animations = female_prop_fix_additive
+	}
+
 	portrait_modifier = { # Chinese
 		trigger = {
 			culture = { has_clothing_gfx = chinese_clothing_gfx }
@@ -957,6 +1038,59 @@ horse_sword_shield = {
 		animations_props = ep2_horse_01_cgallop
 		animations_props = artifact_sword_equipped_prop
 		animations_props = ep1_indian_shield
+		animations = council_marshal_decal
+		animations = no_cloak
+		animations = fat_additive
+		animations = dwarf_additive
+		animations = female_prop_fix_additive
+	}
+
+	portrait_modifier = { # HanJIn: Han shield (high tier) with artifact sword
+		trigger = {
+			any_equipped_character_artifact = { artifact_type = sword }
+			has_clothing_gfx = chinese_clothing_gfx
+			hd_early_era_chinese_trigger = yes
+			OR = {
+				is_knight = yes
+				hd_early_era_high_armor_rank_trigger = yes
+			}
+		}
+		animations_props = ep2_horse_01_cgallop
+		animations_props = artifact_sword_equipped_prop
+		hd_shield_props = hd_han_shield_high
+		animations = council_marshal_decal
+		animations = no_cloak
+		animations = fat_additive
+		animations = dwarf_additive
+		animations = female_prop_fix_additive
+	}
+
+	portrait_modifier = { # HanJIn: Han shield (mid tier) with artifact sword
+		trigger = {
+			any_equipped_character_artifact = { artifact_type = sword }
+			has_clothing_gfx = chinese_clothing_gfx
+			hd_early_era_chinese_trigger = yes
+			hd_early_era_mid_armor_rank_trigger = yes
+		}
+		animations_props = ep2_horse_01_cgallop
+		animations_props = artifact_sword_equipped_prop
+		hd_shield_props = hd_han_shield_mid
+		animations = council_marshal_decal
+		animations = no_cloak
+		animations = fat_additive
+		animations = dwarf_additive
+		animations = female_prop_fix_additive
+	}
+
+	portrait_modifier = { # HanJIn: Han shield (low tier) with artifact sword
+		trigger = {
+			any_equipped_character_artifact = { artifact_type = sword }
+			has_clothing_gfx = chinese_clothing_gfx
+			hd_early_era_chinese_trigger = yes
+		}
+		animations_props = ep2_horse_01_cgallop
+		animations_props = artifact_sword_equipped_prop
+		hd_shield_props = hd_han_shield_low
 		animations = council_marshal_decal
 		animations = no_cloak
 		animations = fat_additive
@@ -1215,6 +1349,56 @@ horse_sword_shield = {
 		animations_props = ep2_horse_01_cgallop
 		animations_props = artisan_sword_indian_prop
 		animations_props = ep1_indian_shield
+		animations = council_marshal_decal
+		animations = no_cloak
+		animations = fat_additive
+		animations = dwarf_additive
+		animations = female_prop_fix_additive
+	}
+
+	portrait_modifier = { # HanJIn: Han shield (high tier)
+		trigger = {
+			culture = { has_clothing_gfx = chinese_clothing_gfx }
+			hd_early_era_chinese_trigger = yes
+			OR = {
+				is_knight = yes
+				hd_early_era_high_armor_rank_trigger = yes
+			}
+		}
+		animations_props = ep2_horse_01_cgallop
+		hd_weapon_props = hd_han_sword_high
+		hd_shield_props = hd_han_shield_high
+		animations = council_marshal_decal
+		animations = no_cloak
+		animations = fat_additive
+		animations = dwarf_additive
+		animations = female_prop_fix_additive
+	}
+
+	portrait_modifier = { # HanJIn: Han shield (mid tier)
+		trigger = {
+			culture = { has_clothing_gfx = chinese_clothing_gfx }
+			hd_early_era_chinese_trigger = yes
+			hd_early_era_mid_armor_rank_trigger = yes
+		}
+		animations_props = ep2_horse_01_cgallop
+		hd_weapon_props = hd_han_sword_high
+		hd_shield_props = hd_han_shield_mid
+		animations = council_marshal_decal
+		animations = no_cloak
+		animations = fat_additive
+		animations = dwarf_additive
+		animations = female_prop_fix_additive
+	}
+
+	portrait_modifier = { # HanJIn: Han shield (low tier)
+		trigger = {
+			culture = { has_clothing_gfx = chinese_clothing_gfx }
+			hd_early_era_chinese_trigger = yes
+		}
+		animations_props = ep2_horse_01_cgallop
+		hd_weapon_props = hd_han_sword_low
+		hd_shield_props = hd_han_shield_low
 		animations = council_marshal_decal
 		animations = no_cloak
 		animations = fat_additive
@@ -1542,6 +1726,35 @@ council_marshal = {
 		animations = female_prop_fix_additive
 	}
 
+	portrait_modifier = { # HanJIn: Han weapon (mid/high tier)
+		trigger = {
+			culture = { has_clothing_gfx = chinese_clothing_gfx }
+			hd_early_era_chinese_trigger = yes
+			OR = {
+				is_knight = yes
+				hd_early_era_high_armor_rank_trigger = yes
+				hd_early_era_mid_armor_rank_trigger = yes
+			}
+		}
+		hd_weapon_props = hd_han_sword_high
+		animations = council_marshal_decal
+		animations = fat_additive
+		animations = dwarf_additive
+		animations = female_prop_fix_additive
+	}
+
+	portrait_modifier = { # HanJIn: Han weapon (low tier)
+		trigger = {
+			culture = { has_clothing_gfx = chinese_clothing_gfx }
+			hd_early_era_chinese_trigger = yes
+		}
+		hd_weapon_props = hd_han_sword_low
+		animations = council_marshal_decal
+		animations = fat_additive
+		animations = dwarf_additive
+		animations = female_prop_fix_additive
+	}
+
 	portrait_modifier = { # Chinese
 		trigger = {
 			culture = { has_clothing_gfx = chinese_clothing_gfx }
@@ -1720,6 +1933,56 @@ council_marshal_shield = {
 		}
 		animations_props = artifact_sword_equipped_prop
 		animations_props = ep2_western_jousting_shield
+		animations = council_marshal_decal
+		animations = fat_additive
+		animations = dwarf_additive
+	}
+
+	portrait_modifier = { # HanJIn: Han shield (high tier) with artifact sword
+		trigger = {
+			any_equipped_character_artifact = { artifact_type = sword }
+			culture = {
+				has_clothing_gfx = chinese_clothing_gfx
+			}
+			hd_early_era_chinese_trigger = yes
+			OR = {
+				is_knight = yes
+				hd_early_era_high_armor_rank_trigger = yes
+			}
+		}
+		animations_props = artifact_sword_equipped_prop
+		hd_shield_props = hd_han_shield_high
+		animations = council_marshal_decal
+		animations = fat_additive
+		animations = dwarf_additive
+	}
+
+	portrait_modifier = { # HanJIn: Han shield (mid tier) with artifact sword
+		trigger = {
+			any_equipped_character_artifact = { artifact_type = sword }
+			culture = {
+				has_clothing_gfx = chinese_clothing_gfx
+			}
+			hd_early_era_chinese_trigger = yes
+			hd_early_era_mid_armor_rank_trigger = yes
+		}
+		animations_props = artifact_sword_equipped_prop
+		hd_shield_props = hd_han_shield_mid
+		animations = council_marshal_decal
+		animations = fat_additive
+		animations = dwarf_additive
+	}
+
+	portrait_modifier = { # HanJIn: Han shield (low tier) with artifact sword
+		trigger = {
+			any_equipped_character_artifact = { artifact_type = sword }
+			culture = {
+				has_clothing_gfx = chinese_clothing_gfx
+			}
+			hd_early_era_chinese_trigger = yes
+		}
+		animations_props = artifact_sword_equipped_prop
+		hd_shield_props = hd_han_shield_low
 		animations = council_marshal_decal
 		animations = fat_additive
 		animations = dwarf_additive
@@ -1980,6 +2243,47 @@ council_marshal_shield = {
 		animations = dwarf_additive
 	}
 
+	portrait_modifier = { # HanJIn: Han shield (high tier)
+		trigger = {
+			culture = { has_clothing_gfx = chinese_clothing_gfx }
+			hd_early_era_chinese_trigger = yes
+			OR = {
+				is_knight = yes
+				hd_early_era_high_armor_rank_trigger = yes
+			}
+		}
+		hd_weapon_props = hd_han_sword_high
+		hd_shield_props = hd_han_shield_high
+		animations = council_marshal_decal
+		animations = fat_additive
+		animations = dwarf_additive
+	}
+
+	portrait_modifier = { # HanJIn: Han shield (mid tier)
+		trigger = {
+			culture = { has_clothing_gfx = chinese_clothing_gfx }
+			hd_early_era_chinese_trigger = yes
+			hd_early_era_mid_armor_rank_trigger = yes
+		}
+		hd_weapon_props = hd_han_sword_high
+		hd_shield_props = hd_han_shield_mid
+		animations = council_marshal_decal
+		animations = fat_additive
+		animations = dwarf_additive
+	}
+
+	portrait_modifier = { # HanJIn: Han shield (low tier)
+		trigger = {
+			culture = { has_clothing_gfx = chinese_clothing_gfx }
+			hd_early_era_chinese_trigger = yes
+		}
+		hd_weapon_props = hd_han_sword_low
+		hd_shield_props = hd_han_shield_low
+		animations = council_marshal_decal
+		animations = fat_additive
+		animations = dwarf_additive
+	}
+
 	portrait_modifier = { # Chinese
 		trigger = {
 			culture = { has_clothing_gfx = chinese_clothing_gfx }
@@ -2161,6 +2465,35 @@ throneRoom_one_handed_passive_1 = {
 			}
 		}
 		animations_props = artisan_sword_indian_prop
+		animations = council_marshal_decal
+		animations = fat_additive
+		animations = dwarf_additive
+		animations = female_prop_fix_additive
+	}
+
+	portrait_modifier = { # HanJIn: Han weapon (mid/high tier)
+		trigger = {
+			culture = { has_clothing_gfx = chinese_clothing_gfx }
+			hd_early_era_chinese_trigger = yes
+			OR = {
+				is_knight = yes
+				hd_early_era_high_armor_rank_trigger = yes
+				hd_early_era_mid_armor_rank_trigger = yes
+			}
+		}
+		hd_weapon_props = hd_han_sword_high
+		animations = council_marshal_decal
+		animations = fat_additive
+		animations = dwarf_additive
+		animations = female_prop_fix_additive
+	}
+
+	portrait_modifier = { # HanJIn: Han weapon (low tier)
+		trigger = {
+			culture = { has_clothing_gfx = chinese_clothing_gfx }
+			hd_early_era_chinese_trigger = yes
+		}
+		hd_weapon_props = hd_han_sword_low
 		animations = council_marshal_decal
 		animations = fat_additive
 		animations = dwarf_additive
@@ -2419,6 +2752,35 @@ throneRoom_two_handed_passive_1 = {
 		animations = female_prop_fix_additive
 	}
 
+	portrait_modifier = { # HanJIn: Han weapon (mid/high tier)
+		trigger = {
+			culture = { has_clothing_gfx = chinese_clothing_gfx }
+			hd_early_era_chinese_trigger = yes
+			OR = {
+				is_knight = yes
+				hd_early_era_high_armor_rank_trigger = yes
+				hd_early_era_mid_armor_rank_trigger = yes
+			}
+		}
+		hd_weapon_props = hd_han_polearm_high_left
+		animations = council_marshal_decal
+		animations = fat_additive
+		animations = dwarf_additive
+		animations = female_prop_fix_additive
+	}
+
+	portrait_modifier = { # HanJIn: Han weapon (low tier)
+		trigger = {
+			culture = { has_clothing_gfx = chinese_clothing_gfx }
+			hd_early_era_chinese_trigger = yes
+		}
+		hd_weapon_props = hd_han_polearm_low_left
+		animations = council_marshal_decal
+		animations = fat_additive
+		animations = dwarf_additive
+		animations = female_prop_fix_additive
+	}
+
 	portrait_modifier = { # Chinese
 		trigger = {
 			culture = {
@@ -2509,6 +2871,50 @@ throneRoom_two_handed_passive_shield = {
 		}
 		animations_props = artifact_spear_equipped_prop_left
 		animations_props = ep1_mediterranean_shield_right
+		animations = council_marshal_decal
+		animations = fat_additive
+		animations = dwarf_additive
+	}
+
+	portrait_modifier = { # HanJIn: Han shield (high tier) with artifact spear
+		trigger = {
+			any_equipped_character_artifact = { artifact_type = spear }
+			has_clothing_gfx = chinese_clothing_gfx
+			hd_early_era_chinese_trigger = yes
+			OR = {
+				is_knight = yes
+				hd_early_era_high_armor_rank_trigger = yes
+			}
+		}
+		animations_props = artifact_spear_equipped_prop_left
+		hd_shield_props = hd_han_shield_high_right
+		animations = council_marshal_decal
+		animations = fat_additive
+		animations = dwarf_additive
+	}
+
+	portrait_modifier = { # HanJIn: Han shield (mid tier) with artifact spear
+		trigger = {
+			any_equipped_character_artifact = { artifact_type = spear }
+			has_clothing_gfx = chinese_clothing_gfx
+			hd_early_era_chinese_trigger = yes
+			hd_early_era_mid_armor_rank_trigger = yes
+		}
+		animations_props = artifact_spear_equipped_prop_left
+		hd_shield_props = hd_han_shield_mid_right
+		animations = council_marshal_decal
+		animations = fat_additive
+		animations = dwarf_additive
+	}
+
+	portrait_modifier = { # HanJIn: Han shield (low tier) with artifact spear
+		trigger = {
+			any_equipped_character_artifact = { artifact_type = spear }
+			has_clothing_gfx = chinese_clothing_gfx
+			hd_early_era_chinese_trigger = yes
+		}
+		animations_props = artifact_spear_equipped_prop_left
+		hd_shield_props = hd_han_shield_low_right
 		animations = council_marshal_decal
 		animations = fat_additive
 		animations = dwarf_additive
@@ -2614,6 +3020,56 @@ throneRoom_two_handed_passive_shield = {
 		animations = dwarf_additive
 		animations = female_prop_fix_additive
 		animations_props = ep1_mena_shield_right
+	}
+
+	portrait_modifier = { # HanJIn: Han shield (high tier)
+		trigger = {
+			culture = {
+				has_clothing_gfx = chinese_clothing_gfx
+			}
+			hd_early_era_chinese_trigger = yes
+			OR = {
+				is_knight = yes
+				hd_early_era_high_armor_rank_trigger = yes
+			}
+		}
+		hd_weapon_props = hd_han_polearm_high_left
+		animations = council_marshal_decal
+		animations = fat_additive
+		animations = dwarf_additive
+		animations = female_prop_fix_additive
+		hd_shield_props = hd_han_shield_high_right
+	}
+
+	portrait_modifier = { # HanJIn: Han shield (mid tier)
+		trigger = {
+			culture = {
+				has_clothing_gfx = chinese_clothing_gfx
+			}
+			hd_early_era_chinese_trigger = yes
+			hd_early_era_mid_armor_rank_trigger = yes
+		}
+		hd_weapon_props = hd_han_polearm_high_left
+		animations = council_marshal_decal
+		animations = fat_additive
+		animations = dwarf_additive
+		animations = female_prop_fix_additive
+		hd_shield_props = hd_han_shield_mid_right
+	}
+
+	portrait_modifier = { # HanJIn: Han shield (low tier)
+		trigger = {
+			culture = {
+				has_clothing_gfx = chinese_clothing_gfx
+			}
+			hd_early_era_chinese_trigger = yes
+		}
+		hd_weapon_props = hd_han_polearm_low_left
+		animations = council_marshal_decal
+		animations = fat_additive
+		animations = dwarf_additive
+		animations = female_prop_fix_additive
+		hd_shield_props = hd_han_shield_low_right
 	}
 
 	portrait_modifier = { # Chinese
@@ -3812,3 +4268,257 @@ closed_book_w_writing_tool = {
 		animations = female_prop_fix_additive
 	}
 }
+
+# 2026-11-25 1.21 原版新增修正包（权杖、书、商人箱等）
+### Cultural Boxes ###
+
+cultural_boxes = {
+
+	portrait_modifier = { # Indian
+		trigger = {
+			OR = {
+				culture = { has_clothing_gfx = indian_clothing_gfx }
+				culture = { has_clothing_gfx = southeast_asian_clothing_gfx }
+			}
+		}
+		animations_props = indian_box_01
+		animations = female_prop_fix_additive
+	}
+
+	portrait_modifier = { # Mediterranean
+		trigger = {
+			OR = {
+				culture = { has_clothing_gfx = iberian_christian_clothing_gfx }
+				culture = { has_clothing_gfx = byzantine_clothing_gfx }
+			}
+		}
+		animations_props = mediterranean_box_01
+		animations = female_prop_fix_additive
+	}
+
+	portrait_modifier = { # MENA
+		trigger = {
+			OR = {
+				culture = { has_clothing_gfx = mena_clothing_gfx }
+				culture = { has_clothing_gfx = iberian_muslim_clothing_gfx }
+				culture = { has_clothing_gfx = african_clothing_gfx }
+			}
+		}
+		animations_props = mena_box_01
+		animations = female_prop_fix_additive
+	}
+
+	portrait_modifier = { # Western
+		trigger = {
+			culture = { has_clothing_gfx = western_clothing_gfx }
+		}
+		animations_props = western_box_01
+		animations = female_prop_fix_additive
+	}
+
+	portrait_modifier = { # Equipped
+		animations_props = western_box_01
+		animations = female_prop_fix_additive
+	}
+}
+
+closed_book_left = {
+	portrait_modifier = { # Mediterranean
+		trigger = {
+			faith = faith:orthodox
+			culture = {
+				OR = {
+					has_clothing_gfx = iberian_christian_clothing_gfx
+					has_clothing_gfx = byzantine_clothing_gfx
+				}
+			}
+		}
+		animations_props = ep1_mediterranean_book_big_left
+		animations = female_prop_fix_additive
+	}
+	portrait_modifier = { # Christians
+		trigger = {
+			religion = religion:christianity_religion
+		}
+		animations_props = pam_bible_ornate_01_a_left
+		animations = female_prop_fix_additive
+	}
+	portrait_modifier = { # MENA
+		trigger = {
+			culture = {
+				OR = {
+					has_clothing_gfx = mena_clothing_gfx
+					has_clothing_gfx = mongol_clothing_gfx
+					has_clothing_gfx = iberian_muslim_clothing_gfx
+				}
+			}
+		}
+		animations_props = ep1_mena_book_big_left
+		animations = female_prop_fix_additive
+	}
+	portrait_modifier = { # India
+		trigger = {
+			culture = {
+				OR = {
+					has_clothing_gfx = indian_clothing_gfx
+					has_clothing_gfx = southeast_asian_clothing_gfx
+				}
+			}
+		}
+		animations_props = ep1_indian_book_big_left
+		animations = female_prop_fix_additive
+	}
+	portrait_modifier = { # China
+		trigger = {
+			culture = {
+				OR = {
+					has_clothing_gfx = chinese_clothing_gfx
+					has_unit_gfx = japanese_unit_gfx
+				}
+			}
+		}
+		animations_props = tgp_chinese_book_closed_left
+		animations = female_prop_fix_additive
+	}
+	portrait_modifier = { # Everything else - not great bc big cross
+		animations_props = ep1_western_book_big_left
+		animations = female_prop_fix_additive
+	}
+}
+
+### Crozier ###
+
+crozier = {
+	portrait_modifier = { # Orthodox ornate
+		trigger = {
+			OR = {
+				faith = faith:orthodox
+				rite = rite:byzantine_rite
+			}
+			any_held_title = { is_head_of_faith = yes }
+		}
+		animations_props = pam_crozier_orthodox_ornate
+	}
+	portrait_modifier = { # Orthodox basic
+		trigger = {
+			OR = {
+				faith = faith:orthodox
+				rite = rite:byzantine_rite
+			}
+		}
+		animations_props = pam_crozier_orthodox_basic
+	}
+	portrait_modifier = { # Catholic ornate
+		trigger = {
+			religion = religion:christianity_religion
+			any_held_title = { is_head_of_faith = yes }
+		}
+		animations_props = pam_crozier_catholic_ornate
+	}
+	portrait_modifier = { # Catholic archbishop / prince-bishop / cardinal
+		trigger = {
+			religion = religion:christianity_religion
+			OR = {
+				portrait_is_archbishop_trigger = yes
+				portrait_is_prince_bishop_trigger = yes
+				portrait_is_cardinal_trigger = yes
+			}
+		}
+		animations_props = pam_crozier_catholic_basic
+	}
+	portrait_modifier = { # Equipped
+		animations_props = bp3_walking_stick
+	}
+}
+
+crozier_right = {
+	portrait_modifier = { # Orthodox ornate
+		trigger = {
+			OR = {
+				faith = faith:orthodox
+				rite = rite:byzantine_rite
+			}
+			any_held_title = { is_head_of_faith = yes }
+		}
+		animations_props = pam_crozier_orthodox_ornate_right
+	}
+	portrait_modifier = { # Orthodox basic
+		trigger = {
+			OR = {
+				faith = faith:orthodox
+				rite = rite:byzantine_rite
+			}
+		}
+		animations_props = pam_crozier_orthodox_basic_right
+	}
+	portrait_modifier = { # Catholic ornate
+		trigger = {
+			religion = religion:christianity_religion
+			any_held_title = { is_head_of_faith = yes }
+		}
+		animations_props = pam_crozier_catholic_ornate_right
+	}
+	portrait_modifier = { # Catholic archbishop / prince-bishop / cardinal
+		trigger = {
+			religion = religion:christianity_religion
+			OR = {
+				portrait_is_archbishop_trigger = yes
+				portrait_is_prince_bishop_trigger = yes
+				portrait_is_cardinal_trigger = yes
+			}
+		}
+		animations_props = pam_crozier_catholic_basic_right
+	}
+	portrait_modifier = { # Equipped
+		animations_props = bp3_walking_stick_right
+	}
+}
+
+crozier_w_bible = {
+	portrait_modifier = { # Orthodox ornate
+		trigger = {
+			OR = {
+				faith = faith:orthodox
+				rite = rite:byzantine_rite
+			}
+			any_held_title = { is_head_of_faith = yes }
+		}
+		animations_props = pam_crozier_orthodox_ornate_right
+		animations_props = pam_bible_ornate_01
+	}
+	portrait_modifier = { # Orthodox basic
+		trigger = {
+			OR = {
+				faith = faith:orthodox
+				rite = rite:byzantine_rite
+			}
+		}
+		animations_props = pam_crozier_orthodox_basic_right
+		animations_props = pam_bible_ornate_01
+	}
+	portrait_modifier = { # Catholic ornate
+		trigger = {
+			religion = religion:christianity_religion
+			any_held_title = { is_head_of_faith = yes }
+		}
+		animations_props = pam_crozier_catholic_ornate_right
+		animations_props = pam_bible_ornate_01
+	}
+	portrait_modifier = { # Catholic archbishop / prince-bishop / cardinal
+		trigger = {
+			religion = religion:christianity_religion
+			OR = {
+				portrait_is_archbishop_trigger = yes
+				portrait_is_prince_bishop_trigger = yes
+				portrait_is_cardinal_trigger = yes
+			}
+		}
+		animations_props = pam_crozier_catholic_basic_right
+		animations_props = pam_bible_ornate_01
+	}
+	portrait_modifier = { # Equipped
+		animations_props = bp3_walking_stick_right
+		animations_props = pam_bible_ornate_01
+	}
+}
+

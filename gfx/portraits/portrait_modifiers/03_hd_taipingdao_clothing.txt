@@ -60,7 +60,7 @@ hd_zhang_jiao_headgear = {
 	}
 }
 
-## 成年男性太平道信众等权配发四款中式黄巾，张角使用上面的专属头巾。
+## 成年男性太平道信众（以仪轨 rite:taipingdao 判断，不再看阵营）等权配发四款中式黄巾，张角使用上面的专属头巾。
 hd_taipingdao_headgear = {
 	usage = game
 	selection_behavior = max
@@ -83,7 +83,8 @@ hd_taipingdao_headgear = {
 				exists = this
 				is_male = yes
 				is_adult = yes
-				faith = faith:taipingdao
+				hd_han_taipingdao_believer_trigger = yes
+				hd_han_pool_royal_trigger = no
 				NOT = { this = character:zhang_jiao }
 			}
 		}

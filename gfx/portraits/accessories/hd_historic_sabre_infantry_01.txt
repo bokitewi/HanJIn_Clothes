@@ -1,4 +1,4 @@
-m_clothes_hd_historic_sabre_infantry_01 = {
+﻿m_clothes_hd_historic_sabre_infantry_01 = {
 	set_tags = "shrink_arms,shrink_chest,shrink_belly,short_skirt"
 	entity = { required_tags = "" shared_pose_entity = torso entity = m_clothes_hd_historic_sabre_infantry_01_entity }
 }
